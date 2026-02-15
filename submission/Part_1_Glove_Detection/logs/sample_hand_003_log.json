@@ -1,0 +1,19 @@
+{
+  "filename": "sample_hand_003.jpg",
+  "timestamp": "2026-02-15T17:48:31.528584",
+  "detections": [
+    {
+      "label": "gloved_hand",
+      "confidence": 0.846,
+      "bbox": [
+        100,
+        100,
+        250,
+        350
+      ]
+    }
+  ],
+  "total_hands": 1,
+  "gloved_count": 1,
+  "bare_count": 0
+}
